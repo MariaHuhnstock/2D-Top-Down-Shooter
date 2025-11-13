@@ -168,6 +168,7 @@ MonoBehaviour:
   speed: 3
   rotationSpeed: 720
   stoppingDistance: 0.5
+  detectionRadius: 4
   spawnAreaCenter: {x: 0, y: 0}
   spawnAreaSize: {x: 20, y: 0}
   spawnZ: 0
@@ -180,3 +181,5 @@ MonoBehaviour:
   maxHealth: 50
   destroyOnDeath: 1
   allowAutoSpawnOnStart: 1
+  coinPrefab: {fileID: 8490560093223116313, guid: dc70666cdeb7b4449af615a60724f327, type: 3}
+  coinDropChance: 1
